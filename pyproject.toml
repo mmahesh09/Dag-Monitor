@@ -1,12 +1,15 @@
 [project]
-name = "c"
+name = "dag-monitor"
 version = "0.1.0"
-description = "Add your description here"
+description = "Dagster AI Monitoring Dashboard"
 readme = "README.md"
 requires-python = ">=3.10,<3.15"
 dependencies = [
     "dagster",
     "dagster-cloud",
+    "pandas",
+    "plotly",
+    "streamlit",
 ]
 
 [project.optional-dependencies]
@@ -20,5 +23,5 @@ requires = ["hatchling>=1.19.0"]
 build-backend = "hatchling.build"
 
 [tool.dagster]
-module_name = "c.definitions"
-code_location_name = "c"
+module_name = "dag_monitor.definitions"
+code_location_name = "dag-monitor"
